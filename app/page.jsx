@@ -1,6 +1,6 @@
 // apps/web/app/page.jsx
 import Link from 'next/link';
-import { getJSON } from '../lib/api';
+import { getJSON } from './api/auth/[...nextauth]/api'; 
 import MarqueeStrip from '../components/home/MarqueeStrip';
 
 // Không dùng type TS nữa – runtime chỉ cần dữ liệu đúng shape là được
@@ -18,7 +18,7 @@ async function fetchFeatured() {
     const res = await getJSON('/products/featured?limit=4');
     return res.items || [];
   } catch {
-    return [];
+  return [];
   }
 }
 

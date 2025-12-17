@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 
-import { getJSON } from '../../../../lib/api';
+import { getJSON } from '../../../api/auth/[...nextauth]/api';
 import ProductGallery from '../../../../components/product/ProductGallery';
 import SkuBuyBox from '../parts/SkuBuyBox';
 

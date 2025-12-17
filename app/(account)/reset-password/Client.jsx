@@ -4,8 +4,9 @@ import { useState } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import Link from 'next/link';
 
+
 const API_BASE = (
-  process.env.BACKEND_URL || 'http://localhost:4000'
+  process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:4000'
 ).replace(/\/$/, '');
 
 export default function Client() {

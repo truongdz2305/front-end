@@ -1,7 +1,7 @@
 // apps/web/app/(catalog)/products/page.jsx
 
 import Link from 'next/link';
-import { getJSON } from '../../../lib/api';
+import { getJSON } from '../../api/auth/[...nextauth]/api'; 
 import AddToCart from './parts/AddToCart';
 import SearchFilters from './parts/SearchFilters';
 import ProductCard from '../../../components/product/ProductCard';

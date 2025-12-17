@@ -8,7 +8,7 @@ const API_BASE_REL = (process.env.NEXT_PUBLIC_API_URL || '/api').replace(
 
 
 const API_BASE_ABS = (
-  process.env.BACKEND_URL ||
+  process.env.NEXT_PUBLIC_BACKEND_URL ||
   'http://localhost:4000'
 ).replace(/\/$/, '');
 

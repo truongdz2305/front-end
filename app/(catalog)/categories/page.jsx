@@ -1,6 +1,6 @@
 // apps/web/app/categories/page.jsx
 import Link from 'next/link';
-import { getJSON } from '../../../lib/api';
+import { getJSON } from '../../api/auth/[...nextauth]/api'; 
 
 async function fetchCategories() {
   try {

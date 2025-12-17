@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "cross-env BACKEND_URL=https://backend-shop-mushroom.onrender.com/ NEXTAUTH_URL=http://localhost:3000 NEXTAUTH_SECRET=303b9d6cec7f27c5c3be6eddf163a2363e76dda1c44db21e27e76cd90aeb9b12 next dev",
+    "dev": "next dev ",
     "build": "next build",
     "start": "next start"
   },

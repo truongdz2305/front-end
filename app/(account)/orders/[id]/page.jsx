@@ -1,7 +1,7 @@
 import { getServerSession } from 'next-auth';
 import { redirect } from 'next/navigation';
-import { authOptions } from '../../../../lib/auth-options';
-import { getJSON } from '../../../../lib/api';
+import { authOptions } from '../../../api/auth/[...nextauth]/auth-options'; 
+import { getJSON } from '../../../api/auth/[...nextauth]/api'; 
 import Button from '../../../../components/ui/Button';
 import PayButton from '../PayButton';
 

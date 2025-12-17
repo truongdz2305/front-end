@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 // Gọi trực tiếp backend để tránh đụng /api/auth của NextAuth
 const API_BASE = (
-  process.env.BACKEND_URL || 'http://localhost:4000'
+  process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:4000'
 ).replace(/\/$/, '');
 
 export default function RegisterPage() {

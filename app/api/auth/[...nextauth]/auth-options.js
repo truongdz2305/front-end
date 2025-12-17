@@ -2,7 +2,7 @@
 import CredentialsProvider from 'next-auth/providers/credentials';
 
 const API_BASE =
-  (process.env.BACKEND_URL ||
+  (process.env.NEXT_PUBLIC_BACKEND_URL ||
     process.env.API_ABSOLUTE_URL ||
     'http://localhost:4000').replace(/\/$/, '');
 

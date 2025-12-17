@@ -3,8 +3,8 @@ import { getServerSession } from 'next-auth';
 import { redirect } from 'next/navigation';
 import Link from 'next/link';
 
-import { authOptions } from '../../../lib/auth-options';
-import { getJSON } from '../../../lib/api';
+  import { authOptions } from '../../api/auth/[...nextauth]/auth-options';
+import { getJSON } from '../../api/auth/[...nextauth]/api'; 
 import OrderListItem from '../../../components/account/OrderListItem';
 
 async function fetchOrders(session) {

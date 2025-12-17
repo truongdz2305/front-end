@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useState, useCallback } from 'react';
 import { useCart } from '../../../hooks/useCart';
 import CartItemRow from '../../../components/cart/CartItemRow';
-import { createCheckoutSession } from '../../../lib/api';
+import { createCheckoutSession } from '../../api/auth/[...nextauth]/api'; 
 
 function formatVND(n) {
   return new Intl.NumberFormat('vi-VN').format(n) + '₫';

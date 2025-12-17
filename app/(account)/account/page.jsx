@@ -2,8 +2,8 @@
 import { getServerSession } from 'next-auth';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { authOptions } from '../../../lib/auth-options';
-import { getJSON } from '../../../lib/api';
+import { authOptions } from '../../api/auth/[...nextauth]/auth-options'; 
+import { getJSON } from '../../api/auth/[...nextauth]/api';
 import SignOutButton from '../../../components/auth/SignOutButton';
 
 async function fetchMyRecentOrders(session) {
